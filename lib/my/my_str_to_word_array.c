@@ -12,8 +12,6 @@
 #include <string.h>
 #include "my.h"
 
-
-
 char **my_str_to_word_array(char *str, char delim)
 {
     char *tmp = NULL;
