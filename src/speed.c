@@ -10,7 +10,7 @@
 float get_speed(float dist)
 {
     float speed = 0;
-    
+
     speed = 0.05;
     if (dist > 400)
         speed = 0.25;
