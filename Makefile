@@ -15,7 +15,9 @@ CFLAGS = -Wextra -Wall -Iinclude
 
 LDFLAGS	=	-L./ -lmy
 
-SRC	=	main.c
+SRC	=	src/main.c		\
+		src/speed.c 	\
+		src/direction.c \
 
 OBJ	=	$(SRC:.c=.o)
 
