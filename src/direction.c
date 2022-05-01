@@ -36,7 +36,7 @@ int direction(void)
     dprintf(1, "get_info_lidar\n");
     getline(&output, &size, stdin);
     array = my_str_to_word_array(output, ':');
-    if (is_end(array) == 1)
+    if (check_if_end(array) == 1)
         return 1;
     if (str_count(array) < 8)
         return 0;
@@ -44,7 +44,7 @@ int direction(void)
     dprintf(1, "wheels_dir:%f\n", direction);
     getline(&output, &size, stdin);
     array = my_str_to_word_array(output, ':');
-    if (is_end(array) == 1)
+    if (check_if_end(array) == 1)
         return 1;
     return 0;
 }

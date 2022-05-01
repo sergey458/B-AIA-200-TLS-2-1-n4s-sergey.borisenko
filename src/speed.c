@@ -35,7 +35,7 @@ int speed(void)
     dprintf(1, "GET_INFO_LIDAR\n");
     getline(&output, &size, stdin);
     array = my_str_to_word_array(output, ':');
-    if (is_end(array) == 1)
+    if (check_if_end(array) == 1)
         return 1;
     if (str_count(array) < 8)
         return 0;
@@ -43,7 +43,7 @@ int speed(void)
     dprintf(1, "car_forward:%f\n", speed);
     getline(&output, &size, stdin);
     array = my_str_to_word_array(output, ':');
-    if (is_end(array) == 1)
+    if (check_if_end(array) == 1)
         return 1;
     return 0;
 }
